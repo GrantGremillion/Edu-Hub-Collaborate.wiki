@@ -18,15 +18,16 @@
 * Box - Used to display background
 * NavBar - Displays the bar at the top of the screen
 
-![image](https://github.com/GrantGremillion/Capstone-Project/assets/74578186/7fe3bbb1-bfa1-4a10-8cc6-479b90044f11)
+![image](https://github.com/GrantGremillion/Capstone-Project/assets/74578186/f562f417-a673-4137-85be-0bea4acd3788)
 * Container - Basic Material ui component to hold other components
 * Grid - Used to align the header and buttons in the page properly
 * Header Box - Custom designed header to go at the top of the container 
 * Text Fields - Material UI text fields
-* Button - Material UI button
+* Buttons - Material UI buttons
   
 
 ## Resulting Page
-![image](https://github.com/GrantGremillion/Capstone-Project/assets/74578186/a106b2f8-94ec-4b5e-8794-f3e507766e01)
+![image](https://github.com/GrantGremillion/Capstone-Project/assets/74578186/d80a7dae-5d36-450c-b0ed-18088447a3e6)
+
 
 
