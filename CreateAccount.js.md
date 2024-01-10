@@ -4,6 +4,7 @@
 
 ## Imports
 ![image](https://github.com/GrantGremillion/Capstone-Project/assets/74578186/1bee3ab6-29eb-450f-92b6-6215555ac3f9)
+* The HeaderBar and NavBar imports are predefined components in out components folder
 
 
 ## Page Layout
