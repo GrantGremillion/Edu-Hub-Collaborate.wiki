@@ -9,21 +9,24 @@
 
 ## Page Layout
 ### Main function to be exported:
-![image](https://github.com/GrantGremillion/Capstone-Project/assets/74578186/d2a648f1-0d6d-4621-a578-3b9eefdaee71)
+![image](https://github.com/GrantGremillion/Capstone-Project/assets/74578186/b41430cb-5c38-4bbf-a57a-2f05b51d210a)
+
 ### Function Components:
-![image](https://github.com/GrantGremillion/Capstone-Project/assets/74578186/95004d01-cd0c-4254-9e94-d72a66d6bc8f)
+![image](https://github.com/GrantGremillion/Capstone-Project/assets/74578186/c7a611a5-bf49-424a-a5b7-693b4988acb8)
+
 * div - Encapsulates everything 
 * Box - Used to display background
 * NavBar - Displays the bar at the top of the screen
 
-![image](https://github.com/GrantGremillion/Capstone-Project/assets/74578186/844380d2-1e90-4c85-9ce9-919370280945)
+![image](https://github.com/GrantGremillion/Capstone-Project/assets/74578186/7fe3bbb1-bfa1-4a10-8cc6-479b90044f11)
 * Container - Basic Material ui component to hold other components
 * Grid - Used to align the header and buttons in the page properly
 * Header Box - Custom designed header to go at the top of the container 
-* Buttons - Material UI buttons
-* Pencil and Paper html images
+* Text Fields - Material UI text fields
+* Button - Material UI button
   
 
 ## Resulting Page
-![image](https://github.com/GrantGremillion/Capstone-Project/assets/74578186/f8ba4a28-0741-4b71-8d54-3d294b34f924)
+![image](https://github.com/GrantGremillion/Capstone-Project/assets/74578186/a106b2f8-94ec-4b5e-8794-f3e507766e01)
+
 
