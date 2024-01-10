@@ -5,7 +5,7 @@
 ## Imports
 ![image](https://github.com/GrantGremillion/Capstone-Project/assets/74578186/47869958-82c4-4c55-99b1-a25d05ccac18)
 
-* The HeaderBar and NavBar imports are predefined components in out components folder
+* The HeaderBar and NavBar imports are predefined components in our components folder
 
 ## Page Layout
 ### Main function to be exported:
