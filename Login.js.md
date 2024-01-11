@@ -1,5 +1,5 @@
 ## Intro
-<p>The login page is the page where existing users can type in their college email, which must end with .edu and their password to get into the Edu Hub Collaborate.</p>
+<p>The login page is a page on the website where existing users can login to their profile using their college credentials. The email address should match with the one in database along with their password. </p>
 
 ## Import
 ![image](https://github.com/GrantGremillion/Capstone-Project/assets/101283051/b9850dfc-97cb-4fb2-b320-ed0fc8868c72)
