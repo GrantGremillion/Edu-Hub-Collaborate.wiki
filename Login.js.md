@@ -6,7 +6,7 @@
  * The HeaderBar is for displaying the titles on a page and NavBar is to navigate menu to enable users to move through and both of them are predefined in the components folder under src.
 
 ## Page Layout
-#### Main function to be exported:
+#### Main function:
 ![image](https://github.com/GrantGremillion/Capstone-Project/assets/101283051/b1ba0bef-4e45-42f9-9d8f-843b586f9d12)
 
 ### Function Components:
