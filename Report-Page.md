@@ -12,12 +12,12 @@
 * Should have faced a technical issue or witnessed an academic integrity violation.
 
 ## Usage
-* Reporting to Developers : 
-1. Enter the details of issue in the text box labeled "Report an Issue to Developers." 
-2. Click the "REPORT TO DEVELOPERS" button to submit the report.
+- **Reporting to Developers** : 
+1.  Enter the details of issue in the text box labeled "Report an Issue to Developers." 
+2.  Click the "REPORT TO DEVELOPERS" button to submit the report.
 
-* Reporting Academic Violations : 
+- **Reporting Academic Violations** : 
 1. Describe the violation in the text box labeled "Report Academic Integrity Violation."
-2.  Click the "REPORT TO PROFESSOR" button to notify the faculty.
+2. Click the "REPORT TO PROFESSOR" button to notify the faculty.
                   
                 
