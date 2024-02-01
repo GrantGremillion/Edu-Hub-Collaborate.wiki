@@ -13,6 +13,11 @@
 * It is recommended to use the up to date version for better experience.
 * Users need permissions to chat and upload files.
 
+## Usage
+* Messaging - Type your message in the input field and click "Send" or press "Enter"
+* File Upload - Click "Choose File" to attach and send files.
+* Reporting an issue - Click "Report" to flag inappropriate content.
+
 
 
 
