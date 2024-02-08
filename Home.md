@@ -1,13 +1,34 @@
-## Documentation Links
+# Documentation Links
 
-[Sprint 1: Account Selection Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-1:-AccountSelection.js)
+## Sprint 1
 
-[Sprint 1: Account Creation Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-1:-CreateAccount.js)
+[Account Selection Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-1:-AccountSelection.js)
 
-[Sprint 1: Login Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-1:-Login.js)
+[Account Creation Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-1:-CreateAccount.js)
 
-[Sprint 1: Recover Password Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-1:-Recoverpassword.js)
+[Login Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-1:-Login.js)
 
-[Sprint 1: Create Class Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-1:-CreateClass.js)
+[Recover Password Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-1:-Recoverpassword.js)
 
-[Sprint 1: Join Class Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-1:-JoinClass.js)
+[Create Class Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-1:-CreateClass.js)
+
+[Join Class Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-1:-JoinClass.js)
+
+## Sprint 2
+
+[Back Button Front End Component](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-2:-Back-Button)
+
+[Chat Interface Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-2:-ChatInterface)
+
+[Create Student Account Front End Page + Backend Implementation](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-2:-Create-Student-Account)
+
+[Create Teacher Account Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-2:-Create-Teacher-Account)
+
+[Dark Theme](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-2:-Dark-Theme)
+
+[Home Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-2:-Home-Page)
+
+[Login Backend Implementation](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-2:-Login-Student-Account)
+
+[Report Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-2:-Report-Page)
+
