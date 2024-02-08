@@ -10,7 +10,7 @@
 
 [Recover Password Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-1:-Recoverpassword.js)
 
-[User Account Settings Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/UserAccountSettings.js)
+[User Account Settings Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-1:-UserAccountSettings.js)
 
 [User Profile Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/UserProfile.js)
 
