@@ -41,3 +41,5 @@
 [Log Out](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Log-Out)
 
 [Create Teacher Account Back End](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Teacher-Account-Backend)
+
+[Create Class](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Create-Class)
