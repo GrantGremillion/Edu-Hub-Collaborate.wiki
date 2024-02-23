@@ -37,3 +37,7 @@
 [Report Front End Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-2:-Report-Page)
 
 ## Sprint 3
+
+[Log Out](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Log-Out)
+
+[Create Teacher Account Back End](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Teacher-Account-Backend)
