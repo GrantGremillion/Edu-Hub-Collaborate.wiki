@@ -43,3 +43,7 @@
 [Create Teacher Account Back End](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Teacher-Account-Backend)
 
 [Create Class](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Create-Class)
+[Chat Forum] (https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Chat-Forum)
+[Connecting Page] (https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Connecting-pages)
+[Reset Password] (https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Reset-Password)
+
