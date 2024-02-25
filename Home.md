@@ -44,9 +44,9 @@
 
 [Create Class](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Create-Class)
 
-[Chat Forum] (https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Chat-Forum)
+[Chat Forum](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Chat-Forum)
 
-[Connecting Page] (https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Connecting-pages)
+[Connecting Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Connecting-pages)
 
-[Reset Password] (https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Reset-Password)
+[Reset Password](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Reset-Password)
 
