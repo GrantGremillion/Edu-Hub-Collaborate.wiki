@@ -50,3 +50,5 @@
 
 [Reset Password](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Reset-Password)
 
+[Teacher View Classes](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Teacher-View-Classes)
+
