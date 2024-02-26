@@ -54,5 +54,7 @@
 
 [Updated Dark Theme](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Edited-Dark-Theme)
 
+[Class Display Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Class-Display-Page)
+
 
 
