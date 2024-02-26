@@ -8,6 +8,6 @@
 
 ## Usage 
 * Enter the text in the input field.
-* Click 'Send Message" to send the message.
+* Click 'Send Message' to send the message.
 * Scroll to see the older text.
 * Messages appear with timestamps.
