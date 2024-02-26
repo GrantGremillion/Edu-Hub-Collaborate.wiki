@@ -1,7 +1,3 @@
-## Page Preview
-![image](https://github.com/GrantGremillion/Capstone-Project/assets/101283051/d564d5b7-6559-42a0-bbc1-a880ca79dc6e)
-
-
 
 ## Purpose
 * We have direct shortcuts on the Home page to the key user-specific pages.
