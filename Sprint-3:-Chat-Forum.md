@@ -4,7 +4,7 @@
 ![image](https://github.com/GrantGremillion/Capstone-Project/assets/101283051/5c4b5bbb-5d6d-4fe0-a5fb-2f9bd007203e)
 
 ## Implementation
-* The forum includes a message display panel, a text input field, and buttons for sending messages. Messages display when and what time the message was sent. The messages are sent with a timestamp, so that we know when the message was sent.
+* The forum includes a message display panel, a text input field, and buttons for sending messages. The messages are sent with a timestamp, so that we know when the message was sent.
 
 ## Usage 
 * Enter the text in the input field.
