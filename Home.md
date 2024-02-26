@@ -52,7 +52,7 @@
 
 [Teacher View Classes](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Teacher-View-Classes)
 
-[Updated Dark Theme](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Edited-Dark-Theme)
+[Updated Dark Theme](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Updated-Dark-Theme)
 
 [Class Display Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-3:-Class-Display-Page)
 
