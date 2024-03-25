@@ -62,7 +62,7 @@
 
 [Change Password](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-4-:--Change-Password)
 
-[Change Display name, bio and upload profile picture] (https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-4:-Change-Display-name,-bio-and-upload-profile-picture)
+[Change Display name, bio and upload profile picture](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-4:-Change-Display-name,-bio-and-upload-profile-picture)
 
 
 
