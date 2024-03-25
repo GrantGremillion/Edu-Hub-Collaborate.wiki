@@ -11,6 +11,6 @@ This forum includes text boxes for users to input their current password, follow
 ## Usage
 
 * The Change Password feature lets user securely update their password.
-First : Type your current password for verification
-Second: enter and confirm your new password
-Finally: click "Change Password" to apply the changes. 
+* First : Type your current password for verification
+* Second: enter and confirm your new password
+* Finally: click "Change Password" to apply the changes. 
