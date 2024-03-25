@@ -64,5 +64,9 @@
 
 [Change Display name, bio and upload profile picture](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-4:-Change-Display-name,-bio-and-upload-profile-picture)
 
+[Classes Display Page Updated](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-4:-Class-Display-Page-Updated)
+
+[Report Page Updated](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-4:-Report-Page-Updated)
+
 
 
