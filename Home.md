@@ -60,5 +60,7 @@
 
 [Chat](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-4:-Chat)
 
+[Change Password](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-4-:--Change-Password)
+
 
 
