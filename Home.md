@@ -70,5 +70,5 @@
 
 ## Sprint 5
 
-
+[Class Chat File Upload](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-5:-Class-Chat-File-Upload)
 
