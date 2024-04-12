@@ -78,3 +78,5 @@
 
 [Teacher Delete a Class and Announcements](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-5:-Teacher-Delete-Class-and-Announcements)
 
+[Upload Profile Picture] (https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-5-:-Upload-Profile-Picture)
+
