@@ -72,3 +72,9 @@
 
 [Class Chat File Upload](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-5:-Class-Chat-File-Upload)
 
+[Calendar Page](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-5:-Calendar-Page)
+
+[Student Leave a Class](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-5:-Student-Leave-a-Class)
+
+[Teacher Delete a Class and Announcements](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-5:-Teacher-Delete-Class-and-Announcements)
+
