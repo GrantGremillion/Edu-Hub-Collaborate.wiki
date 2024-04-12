@@ -80,3 +80,5 @@
 
 [Upload Profile Picture](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-5-:-Upload-Profile-Picture)
 
+[Aspect Ratios](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-5:-Aspect-Ratios)
+
