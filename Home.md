@@ -82,3 +82,5 @@
 
 [Aspect Ratios](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-5:-Aspect-Ratios)
 
+## Sprint 6
+
