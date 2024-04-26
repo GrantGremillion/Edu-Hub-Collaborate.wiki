@@ -85,3 +85,5 @@
 ## Sprint 6
 
 [Create Notecard Set](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-6:-Create-Notecard-Sets)
+
+[Study Notecard Set](https://github.com/GrantGremillion/Capstone-Project/wiki/Sprint-6:-Study-Notecard-Sets)
