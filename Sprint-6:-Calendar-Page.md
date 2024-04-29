@@ -4,4 +4,4 @@
 ## Adding an event
 * By clicking on the desired date on the calendar, a teacher is able to create an "event" by pressing the Add Event button on the right of the text-field that appears.
 * Once an event is created, it is stored in our backend server and is then sent back out for the teacher and students to view at their leisure.
-* This is the teacher calendar page, please not students will not be able to create any events.
+* This is the teacher calendar page. Please note students will not be able to create any events.
